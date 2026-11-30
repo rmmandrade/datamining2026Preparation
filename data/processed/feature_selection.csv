@@ -11,6 +11,7 @@ value_per_member_asinh,Economic value,Core
 days_since_last_visit_imputed,Engagement,Alternative
 total_visits_imputed,Engagement,Alternative
 avg_weekly_visits,Engagement,Alternative
+plan_days_per_week_imputed,Engagement,Alternative
 entitled_visits_last_period_imputed,Engagement,Alternative
 membership_months_imputed,Engagement,Alternative
 uses_print,Service usage,Alternative

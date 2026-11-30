@@ -6,7 +6,7 @@ country_clean,Profiling only,Geographic characteristic
 is_team_account,Exclude - redundant,Prefer number of colleagues for account structure
 n_colleagues_on_account_imputed,Retain for assessment,Potential clustering input
 plan_tier_imputed,Retain for assessment,Potential clustering input
-plan_days_per_week_imputed,Exclude - redundant,Already determined by membership plan
+plan_days_per_week_imputed,Retain for assessment,Potential clustering input
 days_since_last_visit_imputed,Retain for assessment,Potential clustering input
 total_visits_imputed,Retain for assessment,Potential clustering input
 avg_weekly_visits,Retain for assessment,Potential clustering input
