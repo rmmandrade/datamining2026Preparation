@@ -92,6 +92,7 @@ prometheus-client==0.26.0
 prompt-toolkit==3.0.53
 psutil==7.2.2
 pure-eval==0.2.4
+pyampute==0.0.3
 pyarrow==26.0.0
 pycparser==3.12
 pydantic==2.14.2
