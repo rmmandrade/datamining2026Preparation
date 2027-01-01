@@ -136,3 +136,9 @@ widgetsnbextension==4.0.16
 wrapt==2.5.2
 zipp==4.1.2
 scikit-learn==1.9.1
+pyampute==0.0.3
+hdbscan==0.8.44
+kmodes==0.12.2
+scikit-fuzzy==0.5.0
+stepmix==3.0.0
+umap-learn==0.6.1
